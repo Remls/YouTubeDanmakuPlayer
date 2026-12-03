@@ -15,6 +15,6 @@
     <path d="M25 22 L46 32 L25 42 Z" fill="#4cc2ff"/>
   </g>
 
-  <text x="600" y="689" text-anchor="middle" font-family="Bricolage Grotesque, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#e9eef5" letter-spacing="-2">YouTube Danmaku Player</text>
+  <text x="600" y="689" text-anchor="middle" font-family="Bricolage Grotesque, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="#e9eef5" letter-spacing="-2">YouTube Danmaku Player</text>
   <text x="600" y="734" text-anchor="middle" font-family="Instrument Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="500" fill="#9aa7b5">YouTube player with support for danmaku/popup-style comments.</text>
 </svg>
